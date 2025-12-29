@@ -31,7 +31,7 @@ Damos las gracias a todos los [capítulos latinoamericanos](http://www.owasp.org
 
 ## Acerca de OWASP
 <iframe width="100%" max-width="560" height="315" src="https://www.youtube.com/embed/rr8EON3J1g4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-Open Web Application Security Project (OWASP) es una fundación sin fines de lucro que trabaja para mejorar la seguridad del software. Nuestros proyectos incluyen:
+Open Worldwide Application Security Project (OWASP) es una fundación sin fines de lucro que trabaja para mejorar la seguridad del software. Nuestros proyectos incluyen:
 - Proyectos de software de código abierto liderados por la comunidad. Listado [aquí](/projects)
 - Más de 275 capítulos locales en todo el mundo. Listado completo [aquí](/chapters)
 - Decenas de miles de miembros.

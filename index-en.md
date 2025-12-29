@@ -31,7 +31,7 @@ We would like to thank all the [Latin American chapters](http://www.owasp.org/ch
 
 ## About OWASP
 <iframe width="100%" max-width="560" height="315" src="https://www.youtube.com/embed/yD_Dd8Z8jDA" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-The Open Web Application Security Project (OWASP) is a non-profit foundation working to improve software security. Our projects include:
+The Open Worldwide Application Security Project (OWASP) is a non-profit foundation working to improve software security. Our projects include:
 - Community-led open source software projects. Listed [here](/projects)
 - Over 275 local chapters worldwide. Full listing [here](/chapters)
 - Tens of thousands of members.
